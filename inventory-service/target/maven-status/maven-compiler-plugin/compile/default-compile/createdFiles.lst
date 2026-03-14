@@ -1,0 +1,4 @@
+com\example\inventory\InventoryController.class
+com\example\inventory\StockRepository.class
+com\example\inventory\InventoryMain.class
+com\example\inventory\Stock.class

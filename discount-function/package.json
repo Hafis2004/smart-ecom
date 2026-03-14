@@ -1,0 +1,18 @@
+{
+  "name": "discount-function",
+  "version": "1.0.0",
+  "main": "handler.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "serverless": "^4.31.0"
+  },
+  "devDependencies": {
+    "serverless-offline": "^14.5.0"
+  }
+}
